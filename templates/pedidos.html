@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Pedido Veslam</title>
+</head>
+<body>
+    <div style="text-align: center;">
+        <h1>Upload de Arquivos para Pedido</h1>
+
+        <form method="POST" enctype="multipart/form-data" action="/upload">
+
+            <h3>Insira o catalogo atualizado da Veslam</h3>
+            <label for="tabela_veslam">Arquivo .pdf da Veslam</label>
+            <input type="file" id="tabela_veslam" name="tabela_veslam" accept=".pdf" required>
+            <br>
+            <br>
+            <br>
+            <h3>Insira o arquivo excel com os codigos e quantidades</h3>
+            <label for="codigos">Arquivo excel .xlsx</label>
+            <input type="file" id="codigos" name="codigos_pedido" accept=".xlsx" required>
+            <br>
+            <br>
+            <br>
+            <br>
+            <button type="submit">Processar Arquivos</button>
+        </form>
+    </div>
+</body>
+</html>
