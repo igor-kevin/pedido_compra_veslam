@@ -76,8 +76,8 @@ def pdf_to_final_df(tabela_veslam: FileStorage) -> pd.DataFrame:
         print(f"Ocorreu um erro: {e}")
 
     df_completo = arruma_precos(df_completo)
-    print("DataFrame final extraído do PDF:")
-    print(df_completo[53:58])
+    # print("DataFrame final extraído do PDF:")
+    # print(df_completo[53:58])
     return df_completo
 
 
@@ -96,8 +96,8 @@ def arruma_precos(df_completo: pd.DataFrame) -> pd.DataFrame:
     Returns:
         pd.DataFrame:   O DataFrame com as colunas de preço convertidas para float.
     '''
-    print("Antes de arrumar os preços:")
-    print(df_completo[53:58])
+    # print("Antes de arrumar os preços:")
+    # print(df_completo[53:58])
 
     colunas_preco = ['preco1', 'preco2', 'preco3', 'preco4']
 
@@ -118,7 +118,7 @@ def arruma_precos(df_completo: pd.DataFrame) -> pd.DataFrame:
         if col in df_completo.columns: 
             df_completo[col] = pd.to_numeric(df_completo[col])
 
-    print("Depois de filtrar os preços inválidos:")
-    print(df_completo[53:58])
+    # print("Depois de filtrar os preços inválidos:")
+    # print(df_completo[53:58])
 
     return df_completo

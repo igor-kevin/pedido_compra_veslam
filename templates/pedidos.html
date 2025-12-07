@@ -2,7 +2,7 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Pedido Veslam</title>
+    <title>Gerador de Pedidos</title>
 </head>
 <body>
     <div style="text-align: center;">
@@ -10,20 +10,28 @@
 
         <form method="POST" enctype="multipart/form-data" action="/upload">
 
-            <h3>Insira o catalogo atualizado da Veslam</h3>
-            <label for="tabela_veslam">Arquivo .pdf da Veslam</label>
-            <input type="file" id="tabela_veslam" name="tabela_veslam" accept=".pdf" required>
+            <div style="margin-bottom: 20px; border: 1px solid #ccc; padding: 10px; display: inline-block;">
+                <h3>1. Escolha a Loja</h3>
+                <label for="loja_selecionada">Loja do Pedido:</label>
+                <select name="loja_selecionada" id="loja_selecionada" required>
+                    <option value="veslam">Veslam</option>
+                    <option value="tim">TIM</option>
+                    <option value="joya">Joya</option>
+                </select>
+            </div>
             <br>
-            <br>
-            <br>
-            <h3>Insira o arquivo excel com os codigos e quantidades</h3>
+
+            <h3>2. Insira o catálogo (PDF)</h3>
+            <label for="tabela_veslam">Arquivo .pdf</label>
+            <input type="file" id="tabela_veslam" name="tabela_pdf" accept=".pdf" required>
+            <br><br>
+
+            <h3>3. Insira o pedido (Excel)</h3>
             <label for="codigos">Arquivo excel .xlsx</label>
             <input type="file" id="codigos" name="codigos_pedido" accept=".xlsx" required>
-            <br>
-            <br>
-            <br>
-            <br>
-            <button type="submit">Processar Arquivos</button>
+            <br><br><br>
+
+            <button type="submit" style="padding: 10px 20px; font-size: 16px;">Processar Arquivos</button>
         </form>
     </div>
 </body>
